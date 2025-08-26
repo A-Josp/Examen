@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "846088154456",
+    "project_id": "listadetareas-fbb19",
+    "storage_bucket": "listadetareas-fbb19.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:846088154456:android:43acd9a58078fa7502092d",
+        "android_client_info": {
+          "package_name": "com.example.listadetareas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtnoiZxohxb5QuqTo7kefm2SS8XchtQJY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
